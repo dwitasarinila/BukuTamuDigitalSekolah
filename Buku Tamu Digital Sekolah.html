@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!-- saved from url=(0026)http://localhost/index.php -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <title>Buku Tamu Digital Sekolah</title>
+
+    <link href="./Buku Tamu Digital Sekolah_files/bootstrap.min.css" rel="stylesheet">
+
+</head>
+<body class="bg-light">
+
+<div class="container mt-5">
+
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white text-center">
+                    <h3>Buku Tamu Digital Sekolah</h3>
+                </div>
+
+                <div class="card-body">
+
+                    <form action="http://localhost/simpan.php" method="POST">
+
+                        <div class="mb-3">
+                            <label class="form-label">Nama Lengkap</label>
+                            <input type="text" name="nama" class="form-control" required="">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Instansi</label>
+                            <input type="text" name="instansi" class="form-control" required="">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Tujuan Kedatangan</label>
+                            <textarea name="tujuan" rows="4" class="form-control" required=""></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-success">
+                            Simpan Data
+                        </button>
+
+                        <a href="http://localhost/daftar_tamu.php" class="btn btn-primary">
+                            Lihat Daftar Tamu
+                        </a>
+
+                    </form>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+
+</body></html>
